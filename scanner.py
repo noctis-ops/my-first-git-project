@@ -18,7 +18,7 @@ def scan_host(host, start_port=1, end_port=1024):
             s.close()
     return open_ports
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python scanner.py <host> [start_port] [end_port]")
         sys.exit(1)
